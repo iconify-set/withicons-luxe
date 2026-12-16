@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsLuxe: string
 {
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:a-arrow-down */
+    case AArrowDown = 'withicons-luxe:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:a-arrow-up */
+    case AArrowUp = 'withicons-luxe:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:a-large-small */
     case ALargeSmall = 'withicons-luxe:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:abacus */
+    case Abacus = 'withicons-luxe:abacus';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:accessibility */
     case Accessibility = 'withicons-luxe:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:alarm-clock-off */
     case AlarmClockOff = 'withicons-luxe:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-luxe:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:alert-circle */
     case AlertCircle = 'withicons-luxe:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:angry */
     case Angry = 'withicons-luxe:angry';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ant */
+    case Ant = 'withicons-luxe:ant';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:aperture */
     case Aperture = 'withicons-luxe:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:armchair */
     case Armchair = 'withicons-luxe:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:arrow-big-down */
+    case ArrowBigDown = 'withicons-luxe:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:arrow-big-left */
+    case ArrowBigLeft = 'withicons-luxe:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:arrow-big-right */
+    case ArrowBigRight = 'withicons-luxe:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:arrow-big-up */
     case ArrowBigUp = 'withicons-luxe:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-luxe:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:arrow-down-up */
+    case ArrowDownUp = 'withicons-luxe:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:arrow-left */
     case ArrowLeft = 'withicons-luxe:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:arrow-right */
     case ArrowRight = 'withicons-luxe:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:arrow-right-left */
+    case ArrowRightLeft = 'withicons-luxe:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-luxe:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-luxe:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:avocado */
+    case Avocado = 'withicons-luxe:avocado';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:award */
     case Award = 'withicons-luxe:award';
 
@@ -298,14 +331,26 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-luxe:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:badge-help */
+    case BadgeHelp = 'withicons-luxe:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:badge-info */
     case BadgeInfo = 'withicons-luxe:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:badge-minus */
+    case BadgeMinus = 'withicons-luxe:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:badge-percent */
     case BadgePercent = 'withicons-luxe:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:badge-plus */
+    case BadgePlus = 'withicons-luxe:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:badge-x */
     case BadgeX = 'withicons-luxe:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:baggage-claim */
+    case BaggageClaim = 'withicons-luxe:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:baguette */
     case Baguette = 'withicons-luxe:baguette';
@@ -327,6 +372,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:banknote */
     case Banknote = 'withicons-luxe:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-luxe:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:barcode */
     case Barcode = 'withicons-luxe:barcode';
@@ -363,6 +411,12 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:bed */
     case Bed = 'withicons-luxe:bed';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:bed-double */
+    case BedDouble = 'withicons-luxe:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:bed-single */
+    case BedSingle = 'withicons-luxe:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:bee */
     case Bee = 'withicons-luxe:bee';
@@ -412,11 +466,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:black-cat */
     case BlackCat = 'withicons-luxe:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:blinds */
+    case Blinds = 'withicons-luxe:blinds';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:blocks */
     case Blocks = 'withicons-luxe:blocks';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:bluetooth */
     case Bluetooth = 'withicons-luxe:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:bluetooth-connected */
+    case BluetoothConnected = 'withicons-luxe:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:bluetooth-off */
     case BluetoothOff = 'withicons-luxe:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:book */
     case Book = 'withicons-luxe:book';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:book-heart */
+    case BookHeart = 'withicons-luxe:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:book-marked */
     case BookMarked = 'withicons-luxe:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:boxes */
     case Boxes = 'withicons-luxe:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:boxing-glove */
+    case BoxingGlove = 'withicons-luxe:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:braces */
     case Braces = 'withicons-luxe:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:briefcase-medical */
     case BriefcaseMedical = 'withicons-luxe:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:bring-to-front */
+    case BringToFront = 'withicons-luxe:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:broom */
     case Broom = 'withicons-luxe:broom';
@@ -517,11 +586,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cable */
     case Cable = 'withicons-luxe:cable';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cable-car */
+    case CableCar = 'withicons-luxe:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cactus */
     case Cactus = 'withicons-luxe:cactus';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cake */
     case Cake = 'withicons-luxe:cake';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cake-slice */
+    case CakeSlice = 'withicons-luxe:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:calculator */
     case Calculator = 'withicons-luxe:calculator';
@@ -535,8 +610,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:calendar-clock */
     case CalendarClock = 'withicons-luxe:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:calendar-cog */
+    case CalendarCog = 'withicons-luxe:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:calendar-dates */
+    case CalendarDates = 'withicons-luxe:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:calendar-days */
     case CalendarDays = 'withicons-luxe:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:calendar-fold */
+    case CalendarFold = 'withicons-luxe:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:calendar-heart */
     case CalendarHeart = 'withicons-luxe:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:camera-off */
     case CameraOff = 'withicons-luxe:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:camera-plus */
+    case CameraPlus = 'withicons-luxe:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:candy */
     case Candy = 'withicons-luxe:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:car-front */
     case CarFront = 'withicons-luxe:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:caravan */
+    case Caravan = 'withicons-luxe:caravan';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:carrot */
     case Carrot = 'withicons-luxe:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cash-register */
     case CashRegister = 'withicons-luxe:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cassette-tape */
+    case CassetteTape = 'withicons-luxe:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cast */
     case Cast = 'withicons-luxe:cast';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:castle */
+    case Castle = 'withicons-luxe:castle';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cat */
     case Cat = 'withicons-luxe:cat';
@@ -634,6 +730,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-luxe:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-bubble */
+    case ChartBubble = 'withicons-luxe:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-candlestick */
     case ChartCandlestick = 'withicons-luxe:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-gantt */
     case ChartGantt = 'withicons-luxe:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-histogram */
+    case ChartHistogram = 'withicons-luxe:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-line */
     case ChartLine = 'withicons-luxe:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-pie */
     case ChartPie = 'withicons-luxe:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-radar */
+    case ChartRadar = 'withicons-luxe:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-scatter */
     case ChartScatter = 'withicons-luxe:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-spline */
     case ChartSpline = 'withicons-luxe:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-treemap */
+    case ChartTreemap = 'withicons-luxe:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chart-waterfall */
+    case ChartWaterfall = 'withicons-luxe:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:check */
     case Check = 'withicons-luxe:check';
@@ -717,6 +828,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chevrons-up-down */
     case ChevronsUpDown = 'withicons-luxe:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chili */
+    case Chili = 'withicons-luxe:chili';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:chinese-knot */
     case ChineseKnot = 'withicons-luxe:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:clock-check */
     case ClockCheck = 'withicons-luxe:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:clock-plus */
+    case ClockPlus = 'withicons-luxe:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:close */
     case Close = 'withicons-luxe:close';
 
@@ -853,8 +970,14 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cloud-lightning */
     case CloudLightning = 'withicons-luxe:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cloud-lock */
+    case CloudLock = 'withicons-luxe:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cloud-moon */
     case CloudMoon = 'withicons-luxe:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-luxe:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cloud-off */
     case CloudOff = 'withicons-luxe:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:contact */
     case Contact = 'withicons-luxe:contact';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:contact-round */
+    case ContactRound = 'withicons-luxe:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:contactless */
     case Contactless = 'withicons-luxe:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:copy-check */
     case CopyCheck = 'withicons-luxe:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:copy-plus */
+    case CopyPlus = 'withicons-luxe:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:corner-down-left */
     case CornerDownLeft = 'withicons-luxe:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:corner-up-right */
     case CornerUpRight = 'withicons-luxe:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cow */
+    case Cow = 'withicons-luxe:cow';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:cpu */
     case Cpu = 'withicons-luxe:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:crown */
     case Crown = 'withicons-luxe:crown';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:crutch */
+    case Crutch = 'withicons-luxe:crutch';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:crystal-ball */
     case CrystalBall = 'withicons-luxe:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:dollar-sign */
     case DollarSign = 'withicons-luxe:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:dolphin */
+    case Dolphin = 'withicons-luxe:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:donut */
     case Donut = 'withicons-luxe:donut';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:door-closed */
     case DoorClosed = 'withicons-luxe:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:door-lock */
+    case DoorLock = 'withicons-luxe:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:door-open */
     case DoorOpen = 'withicons-luxe:door-open';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:download */
     case Download = 'withicons-luxe:download';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:drafting-compass */
+    case DraftingCompass = 'withicons-luxe:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:drag-handle */
     case DragHandle = 'withicons-luxe:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:droplet */
     case Droplet = 'withicons-luxe:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:droplet-off */
+    case DropletOff = 'withicons-luxe:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:droplets */
     case Droplets = 'withicons-luxe:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:egg */
     case Egg = 'withicons-luxe:egg';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:egg-fried */
+    case EggFried = 'withicons-luxe:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:elephant */
+    case Elephant = 'withicons-luxe:elephant';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:eraser */
     case Eraser = 'withicons-luxe:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:fence */
     case Fence = 'withicons-luxe:fence';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ferris-wheel */
+    case FerrisWheel = 'withicons-luxe:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file */
     case File = 'withicons-luxe:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-audio */
     case FileAudio = 'withicons-luxe:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-badge */
+    case FileBadge = 'withicons-luxe:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-box */
+    case FileBox = 'withicons-luxe:file-box';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-chart */
     case FileChart = 'withicons-luxe:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-down */
     case FileDown = 'withicons-luxe:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-heart */
+    case FileHeart = 'withicons-luxe:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-image */
     case FileImage = 'withicons-luxe:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-json */
     case FileJson = 'withicons-luxe:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-key */
+    case FileKey = 'withicons-luxe:file-key';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-lock */
     case FileLock = 'withicons-luxe:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-question */
     case FileQuestion = 'withicons-luxe:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-scan */
+    case FileScan = 'withicons-luxe:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-search */
     case FileSearch = 'withicons-luxe:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-signature */
+    case FileSignature = 'withicons-luxe:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-spreadsheet */
     case FileSpreadsheet = 'withicons-luxe:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-symlink */
+    case FileSymlink = 'withicons-luxe:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-terminal */
+    case FileTerminal = 'withicons-luxe:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-text */
     case FileText = 'withicons-luxe:file-text';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-up */
     case FileUp = 'withicons-luxe:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-user */
+    case FileUser = 'withicons-luxe:file-user';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:file-video */
     case FileVideo = 'withicons-luxe:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:fingerprint */
     case Fingerprint = 'withicons-luxe:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:fire-extinguisher */
+    case FireExtinguisher = 'withicons-luxe:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:firecracker */
     case Firecracker = 'withicons-luxe:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:fish */
     case Fish = 'withicons-luxe:fish';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:fishing-rod */
+    case FishingRod = 'withicons-luxe:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:flag */
     case Flag = 'withicons-luxe:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:flask-conical */
     case FlaskConical = 'withicons-luxe:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:flask-round */
+    case FlaskRound = 'withicons-luxe:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:flip-horizontal */
     case FlipHorizontal = 'withicons-luxe:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:flower */
     case Flower = 'withicons-luxe:flower';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:flower-2 */
+    case Flower_2 = 'withicons-luxe:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder */
     case Folder = 'withicons-luxe:folder';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-archive */
+    case FolderArchive = 'withicons-luxe:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-check */
     case FolderCheck = 'withicons-luxe:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-closed */
+    case FolderClosed = 'withicons-luxe:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-code */
+    case FolderCode = 'withicons-luxe:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-cog */
+    case FolderCog = 'withicons-luxe:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-down */
     case FolderDown = 'withicons-luxe:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-git */
+    case FolderGit = 'withicons-luxe:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-heart */
+    case FolderHeart = 'withicons-luxe:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-input */
+    case FolderInput = 'withicons-luxe:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-kanban */
+    case FolderKanban = 'withicons-luxe:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-key */
+    case FolderKey = 'withicons-luxe:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-lock */
     case FolderLock = 'withicons-luxe:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-open */
     case FolderOpen = 'withicons-luxe:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-output */
+    case FolderOutput = 'withicons-luxe:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-pen */
+    case FolderPen = 'withicons-luxe:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-plus */
     case FolderPlus = 'withicons-luxe:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-search */
     case FolderSearch = 'withicons-luxe:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-sync */
+    case FolderSync = 'withicons-luxe:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:folder-tree */
     case FolderTree = 'withicons-luxe:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:footprints */
     case Footprints = 'withicons-luxe:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:forklift */
+    case Forklift = 'withicons-luxe:forklift';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:forward */
     case Forward = 'withicons-luxe:forward';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:french-fries */
+    case FrenchFries = 'withicons-luxe:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:frown */
     case Frown = 'withicons-luxe:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:git-branch-plus */
     case GitBranchPlus = 'withicons-luxe:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:git-cherry-pick */
+    case GitCherryPick = 'withicons-luxe:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:git-commit */
     case GitCommit = 'withicons-luxe:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:grid-2x2 */
     case Grid_2x2 = 'withicons-luxe:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:grid-3x3 */
+    case Grid_3x3 = 'withicons-luxe:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:grip-horizontal */
     case GripHorizontal = 'withicons-luxe:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:gulal */
     case Gulal = 'withicons-luxe:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ham */
+    case Ham = 'withicons-luxe:ham';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hammer */
     case Hammer = 'withicons-luxe:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hand-coins */
     case HandCoins = 'withicons-luxe:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hand-grab */
+    case HandGrab = 'withicons-luxe:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hand-heart */
     case HandHeart = 'withicons-luxe:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hand-helping */
+    case HandHelping = 'withicons-luxe:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hand-metal */
+    case HandMetal = 'withicons-luxe:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hand-sanitizer */
+    case HandSanitizer = 'withicons-luxe:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:handshake */
     case Handshake = 'withicons-luxe:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:heading-3 */
     case Heading_3 = 'withicons-luxe:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:heading-4 */
+    case Heading_4 = 'withicons-luxe:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:headphones */
     case Headphones = 'withicons-luxe:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:history */
     case History = 'withicons-luxe:history';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hockey */
+    case Hockey = 'withicons-luxe:hockey';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:holi-splash */
     case HoliSplash = 'withicons-luxe:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hospital */
     case Hospital = 'withicons-luxe:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hospital-bed */
+    case HospitalBed = 'withicons-luxe:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hot-cocoa */
     case HotCocoa = 'withicons-luxe:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hot-dog */
+    case HotDog = 'withicons-luxe:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:hotel */
     case Hotel = 'withicons-luxe:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ice-cream */
     case IceCream = 'withicons-luxe:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-luxe:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:id-card */
     case IdCard = 'withicons-luxe:id-card';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:image */
     case Image = 'withicons-luxe:image';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:image-down */
+    case ImageDown = 'withicons-luxe:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:image-minus */
+    case ImageMinus = 'withicons-luxe:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:image-off */
     case ImageOff = 'withicons-luxe:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:image-play */
+    case ImagePlay = 'withicons-luxe:image-play';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:image-plus */
     case ImagePlus = 'withicons-luxe:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:image-sparkles */
     case ImageSparkles = 'withicons-luxe:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:image-up */
+    case ImageUp = 'withicons-luxe:image-up';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:images */
     case Images = 'withicons-luxe:images';
@@ -1537,6 +1822,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:info-circle */
     case InfoCircle = 'withicons-luxe:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:iron */
+    case Iron = 'withicons-luxe:iron';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:italic */
     case Italic = 'withicons-luxe:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:kanban */
     case Kanban = 'withicons-luxe:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:kayak */
+    case Kayak = 'withicons-luxe:kayak';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:key */
     case Key = 'withicons-luxe:key';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:key-round */
     case KeyRound = 'withicons-luxe:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:key-square */
+    case KeySquare = 'withicons-luxe:key-square';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:keyboard */
     case Keyboard = 'withicons-luxe:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:keyboard-off */
+    case KeyboardOff = 'withicons-luxe:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:kite */
     case Kite = 'withicons-luxe:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:laddoo */
     case Laddoo = 'withicons-luxe:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ladybug */
+    case Ladybug = 'withicons-luxe:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:lamp */
     case Lamp = 'withicons-luxe:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:lamp-ceiling */
+    case LampCeiling = 'withicons-luxe:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:lamp-desk */
     case LampDesk = 'withicons-luxe:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:lamp-floor */
+    case LampFloor = 'withicons-luxe:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:landmark */
     case Landmark = 'withicons-luxe:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:layout-list */
     case LayoutList = 'withicons-luxe:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-luxe:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:layout-template */
     case LayoutTemplate = 'withicons-luxe:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:leaf */
     case Leaf = 'withicons-luxe:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:leafy-green */
+    case LeafyGreen = 'withicons-luxe:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:library */
     case Library = 'withicons-luxe:library';
@@ -1623,6 +1935,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:lightbulb-off */
     case LightbulbOff = 'withicons-luxe:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:lighthouse */
+    case Lighthouse = 'withicons-luxe:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:link */
     case Link = 'withicons-luxe:link';
@@ -1639,6 +1954,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:list-checks */
     case ListChecks = 'withicons-luxe:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:list-collapse */
+    case ListCollapse = 'withicons-luxe:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:list-filter */
     case ListFilter = 'withicons-luxe:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:list-plus */
     case ListPlus = 'withicons-luxe:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:list-start */
+    case ListStart = 'withicons-luxe:list-start';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:list-todo */
     case ListTodo = 'withicons-luxe:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:list-tree */
     case ListTree = 'withicons-luxe:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:list-video */
+    case ListVideo = 'withicons-luxe:list-video';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:list-x */
     case ListX = 'withicons-luxe:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:loader-circle */
     case LoaderCircle = 'withicons-luxe:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-luxe:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:locate-fixed */
     case LocateFixed = 'withicons-luxe:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:lunar-drum */
     case LunarDrum = 'withicons-luxe:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:lungs */
+    case Lungs = 'withicons-luxe:lungs';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:magnet */
     case Magnet = 'withicons-luxe:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:map-pin-check */
     case MapPinCheck = 'withicons-luxe:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:map-pin-house */
+    case MapPinHouse = 'withicons-luxe:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:map-pin-off */
     case MapPinOff = 'withicons-luxe:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:map-pin-plus */
     case MapPinPlus = 'withicons-luxe:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:map-pinned */
+    case MapPinned = 'withicons-luxe:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:marigold */
     case Marigold = 'withicons-luxe:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:megaphone */
     case Megaphone = 'withicons-luxe:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:megaphone-off */
+    case MegaphoneOff = 'withicons-luxe:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:meh */
     case Meh = 'withicons-luxe:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-circle-more */
     case MessageCircleMore = 'withicons-luxe:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-circle-off */
+    case MessageCircleOff = 'withicons-luxe:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-circle-plus */
     case MessageCirclePlus = 'withicons-luxe:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-circle-question */
     case MessageCircleQuestion = 'withicons-luxe:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-circle-reply */
+    case MessageCircleReply = 'withicons-luxe:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-circle-warning */
+    case MessageCircleWarning = 'withicons-luxe:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-circle-x */
+    case MessageCircleX = 'withicons-luxe:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-square */
     case MessageSquare = 'withicons-luxe:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-square-dot */
     case MessageSquareDot = 'withicons-luxe:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-square-heart */
+    case MessageSquareHeart = 'withicons-luxe:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-square-more */
+    case MessageSquareMore = 'withicons-luxe:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-square-plus */
     case MessageSquarePlus = 'withicons-luxe:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-square-quote */
+    case MessageSquareQuote = 'withicons-luxe:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:message-square-text */
     case MessageSquareText = 'withicons-luxe:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:messages */
     case Messages = 'withicons-luxe:messages';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:messages-square */
+    case MessagesSquare = 'withicons-luxe:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:mic-2 */
+    case Mic_2 = 'withicons-luxe:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:mic-vocal */
     case MicVocal = 'withicons-luxe:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:monitor */
     case Monitor = 'withicons-luxe:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:monitor-check */
+    case MonitorCheck = 'withicons-luxe:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:monitor-off */
     case MonitorOff = 'withicons-luxe:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:monitor-play */
+    case MonitorPlay = 'withicons-luxe:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:monitor-smartphone */
     case MonitorSmartphone = 'withicons-luxe:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:monitor-speaker */
+    case MonitorSpeaker = 'withicons-luxe:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:moon */
     case Moon = 'withicons-luxe:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:move */
     case Move = 'withicons-luxe:move';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:move-diagonal */
+    case MoveDiagonal = 'withicons-luxe:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:mushroom */
     case Mushroom = 'withicons-luxe:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:music-note */
     case MusicNote = 'withicons-luxe:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:music-off */
+    case MusicOff = 'withicons-luxe:music-off';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:navigation */
     case Navigation = 'withicons-luxe:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:octagon-x */
     case OctagonX = 'withicons-luxe:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:octopus */
+    case Octopus = 'withicons-luxe:octopus';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:oven */
     case Oven = 'withicons-luxe:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:package-plus */
     case PackagePlus = 'withicons-luxe:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:package-search */
+    case PackageSearch = 'withicons-luxe:package-search';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:package-x */
     case PackageX = 'withicons-luxe:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:panel-bottom */
     case PanelBottom = 'withicons-luxe:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:panel-left */
+    case PanelLeft = 'withicons-luxe:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:panel-left-close */
     case PanelLeftClose = 'withicons-luxe:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:paw-print */
     case PawPrint = 'withicons-luxe:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:peach */
+    case Peach = 'withicons-luxe:peach';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:peacock-feather */
     case PeacockFeather = 'withicons-luxe:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:pear */
+    case Pear = 'withicons-luxe:pear';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:pen-line */
     case PenLine = 'withicons-luxe:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:pencil */
     case Pencil = 'withicons-luxe:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:pencil-off */
+    case PencilOff = 'withicons-luxe:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:pencil-ruler */
     case PencilRuler = 'withicons-luxe:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:percent */
     case Percent = 'withicons-luxe:percent';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:person-cycling */
+    case PersonCycling = 'withicons-luxe:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:person-dancing */
+    case PersonDancing = 'withicons-luxe:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:person-running */
     case PersonRunning = 'withicons-luxe:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:person-swimming */
     case PersonSwimming = 'withicons-luxe:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:person-walking */
+    case PersonWalking = 'withicons-luxe:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:phone */
     case Phone = 'withicons-luxe:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:phone-outgoing */
     case PhoneOutgoing = 'withicons-luxe:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:phone-plus */
+    case PhonePlus = 'withicons-luxe:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:piano */
     case Piano = 'withicons-luxe:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:pin-off */
     case PinOff = 'withicons-luxe:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:pinata */
+    case Pinata = 'withicons-luxe:pinata';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:pipette */
     case Pipette = 'withicons-luxe:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:plum-blossom */
     case PlumBlossom = 'withicons-luxe:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:plumbob */
+    case Plumbob = 'withicons-luxe:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:plus */
     case Plus = 'withicons-luxe:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:popcorn */
     case Popcorn = 'withicons-luxe:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:postcard */
+    case Postcard = 'withicons-luxe:postcard';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:potted-plant */
     case PottedPlant = 'withicons-luxe:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:presentation */
     case Presentation = 'withicons-luxe:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:pretzel */
+    case Pretzel = 'withicons-luxe:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:printer */
     case Printer = 'withicons-luxe:printer';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:printer-check */
+    case PrinterCheck = 'withicons-luxe:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:projector */
     case Projector = 'withicons-luxe:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:rangoli-pattern */
     case RangoliPattern = 'withicons-luxe:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:rat */
+    case Rat = 'withicons-luxe:rat';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:receipt */
     case Receipt = 'withicons-luxe:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:redo */
     case Redo = 'withicons-luxe:redo';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:redo-2 */
+    case Redo_2 = 'withicons-luxe:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:refresh */
     case Refresh = 'withicons-luxe:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:rocket */
     case Rocket = 'withicons-luxe:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:roller-coaster */
+    case RollerCoaster = 'withicons-luxe:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:rolling-pin */
     case RollingPin = 'withicons-luxe:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:rose-bouquet */
     case RoseBouquet = 'withicons-luxe:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:rotate-3d */
+    case Rotate_3d = 'withicons-luxe:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:rotate-ccw */
     case RotateCcw = 'withicons-luxe:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:rss */
     case Rss = 'withicons-luxe:rss';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:rugby */
+    case Rugby = 'withicons-luxe:rugby';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ruler */
     case Ruler = 'withicons-luxe:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:scan-face */
     case ScanFace = 'withicons-luxe:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:scan-line */
+    case ScanLine = 'withicons-luxe:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:scan-qr-code */
+    case ScanQrCode = 'withicons-luxe:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:scan-search */
     case ScanSearch = 'withicons-luxe:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:screen-share */
     case ScreenShare = 'withicons-luxe:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:screen-share-off */
+    case ScreenShareOff = 'withicons-luxe:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:screwdriver */
     case Screwdriver = 'withicons-luxe:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:send-horizontal */
     case SendHorizontal = 'withicons-luxe:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:send-to-back */
+    case SendToBack = 'withicons-luxe:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:server */
     case Server = 'withicons-luxe:server';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:server-cog */
     case ServerCog = 'withicons-luxe:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:server-crash */
+    case ServerCrash = 'withicons-luxe:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:server-off */
     case ServerOff = 'withicons-luxe:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shield-alert */
     case ShieldAlert = 'withicons-luxe:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shield-ban */
+    case ShieldBan = 'withicons-luxe:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shield-check */
     case ShieldCheck = 'withicons-luxe:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-luxe:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shield-half */
     case ShieldHalf = 'withicons-luxe:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shirt */
     case Shirt = 'withicons-luxe:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shoe */
+    case Shoe = 'withicons-luxe:shoe';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shopping-bag */
     case ShoppingBag = 'withicons-luxe:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-luxe:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shopping-cart-x */
+    case ShoppingCartX = 'withicons-luxe:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shovel */
     case Shovel = 'withicons-luxe:shovel';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shower-head */
     case ShowerHead = 'withicons-luxe:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shrimp */
+    case Shrimp = 'withicons-luxe:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:shuffle */
     case Shuffle = 'withicons-luxe:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:signal */
     case Signal = 'withicons-luxe:signal';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:signal-high */
+    case SignalHigh = 'withicons-luxe:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:signal-zero */
+    case SignalZero = 'withicons-luxe:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:signature */
     case Signature = 'withicons-luxe:signature';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:signpost */
     case Signpost = 'withicons-luxe:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:sim-card */
+    case SimCard = 'withicons-luxe:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:siren */
     case Siren = 'withicons-luxe:siren';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:skateboard */
+    case Skateboard = 'withicons-luxe:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:skip-back */
     case SkipBack = 'withicons-luxe:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:sliders */
     case Sliders = 'withicons-luxe:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-luxe:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:smartphone */
     case Smartphone = 'withicons-luxe:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:smartphone-charging */
     case SmartphoneCharging = 'withicons-luxe:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:smartphone-lock */
+    case SmartphoneLock = 'withicons-luxe:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:smartphone-message */
     case SmartphoneMessage = 'withicons-luxe:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:smile-plus */
     case SmilePlus = 'withicons-luxe:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:snail */
+    case Snail = 'withicons-luxe:snail';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:snake */
+    case Snake = 'withicons-luxe:snake';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:snow-globe */
     case SnowGlobe = 'withicons-luxe:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:snowboard */
+    case Snowboard = 'withicons-luxe:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:snowflake */
     case Snowflake = 'withicons-luxe:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:split */
     case Split = 'withicons-luxe:split';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:spray-can */
+    case SprayCan = 'withicons-luxe:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:sprout */
     case Sprout = 'withicons-luxe:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:square-minus */
     case SquareMinus = 'withicons-luxe:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:square-play */
+    case SquarePlay = 'withicons-luxe:square-play';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:square-plus */
     case SquarePlus = 'withicons-luxe:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-luxe:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:square-terminal */
     case SquareTerminal = 'withicons-luxe:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:square-x */
     case SquareX = 'withicons-luxe:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:squirrel */
+    case Squirrel = 'withicons-luxe:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:stamp */
     case Stamp = 'withicons-luxe:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:sun-moon */
     case SunMoon = 'withicons-luxe:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:sun-snow */
+    case SunSnow = 'withicons-luxe:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:sunrise */
     case Sunrise = 'withicons-luxe:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:superscript */
     case Superscript = 'withicons-luxe:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:surfboard */
+    case Surfboard = 'withicons-luxe:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:surprised */
     case Surprised = 'withicons-luxe:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:tablet */
     case Tablet = 'withicons-luxe:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:tablet-smartphone */
+    case TabletSmartphone = 'withicons-luxe:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:taco */
+    case Taco = 'withicons-luxe:taco';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:tag */
     case Tag = 'withicons-luxe:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:text-cursor-input */
     case TextCursorInput = 'withicons-luxe:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:text-quote */
+    case TextQuote = 'withicons-luxe:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:text-search */
     case TextSearch = 'withicons-luxe:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ticket */
     case Ticket = 'withicons-luxe:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ticket-check */
+    case TicketCheck = 'withicons-luxe:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ticket-percent */
     case TicketPercent = 'withicons-luxe:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:tickets-plane */
+    case TicketsPlane = 'withicons-luxe:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:timer */
     case Timer = 'withicons-luxe:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:timer-reset */
     case TimerReset = 'withicons-luxe:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:toaster */
+    case Toaster = 'withicons-luxe:toaster';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:toggle */
     case Toggle = 'withicons-luxe:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:toggle-right */
+    case ToggleRight = 'withicons-luxe:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:toilet */
     case Toilet = 'withicons-luxe:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:tornado */
     case Tornado = 'withicons-luxe:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:tractor */
+    case Tractor = 'withicons-luxe:tractor';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:traffic-cone */
     case TrafficCone = 'withicons-luxe:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:train */
     case Train = 'withicons-luxe:train';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:tram-front */
+    case TramFront = 'withicons-luxe:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:trash */
     case Trash = 'withicons-luxe:trash';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:trash-2 */
     case Trash_2 = 'withicons-luxe:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:trash-x */
+    case TrashX = 'withicons-luxe:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:tree-deciduous */
     case TreeDeciduous = 'withicons-luxe:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:trending-up */
     case TrendingUp = 'withicons-luxe:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:trending-up-down */
+    case TrendingUpDown = 'withicons-luxe:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:triangle */
     case Triangle = 'withicons-luxe:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:truck */
     case Truck = 'withicons-luxe:truck';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:trumpet */
+    case Trumpet = 'withicons-luxe:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:turtle */
     case Turtle = 'withicons-luxe:turtle';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:tv */
     case Tv = 'withicons-luxe:tv';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:tv-minimal */
+    case TvMinimal = 'withicons-luxe:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:type */
     case Type = 'withicons-luxe:type';
@@ -2800,11 +3355,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:umbrella */
     case Umbrella = 'withicons-luxe:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:umbrella-off */
+    case UmbrellaOff = 'withicons-luxe:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:underline */
     case Underline = 'withicons-luxe:underline';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:undo */
     case Undo = 'withicons-luxe:undo';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:undo-2 */
+    case Undo_2 = 'withicons-luxe:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:ungroup */
     case Ungroup = 'withicons-luxe:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:user-heart */
     case UserHeart = 'withicons-luxe:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:user-key */
+    case UserKey = 'withicons-luxe:user-key';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:user-lock */
     case UserLock = 'withicons-luxe:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:user-round */
     case UserRound = 'withicons-luxe:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:user-round-check */
+    case UserRoundCheck = 'withicons-luxe:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:user-round-plus */
+    case UserRoundPlus = 'withicons-luxe:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:user-search */
     case UserSearch = 'withicons-luxe:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:users-round */
     case UsersRound = 'withicons-luxe:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:users-x */
+    case UsersX = 'withicons-luxe:users-x';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:utensils */
     case Utensils = 'withicons-luxe:utensils';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:utensils-crossed */
     case UtensilsCrossed = 'withicons-luxe:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:vacuum */
+    case Vacuum = 'withicons-luxe:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:variable */
     case Variable = 'withicons-luxe:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:video-plus */
     case VideoPlus = 'withicons-luxe:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:violin */
+    case Violin = 'withicons-luxe:violin';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:virus */
     case Virus = 'withicons-luxe:virus';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:voicemail */
     case Voicemail = 'withicons-luxe:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:volcano */
+    case Volcano = 'withicons-luxe:volcano';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:volleyball */
     case Volleyball = 'withicons-luxe:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:vr-headset */
     case VrHeadset = 'withicons-luxe:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:walkie-talkie */
+    case WalkieTalkie = 'withicons-luxe:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:wallet */
     case Wallet = 'withicons-luxe:wallet';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:wallet-cards */
     case WalletCards = 'withicons-luxe:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:wallet-minimal */
+    case WalletMinimal = 'withicons-luxe:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:wand */
     case Wand = 'withicons-luxe:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:water-balloon */
     case WaterBalloon = 'withicons-luxe:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:watermelon */
+    case Watermelon = 'withicons-luxe:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:waves */
     case Waves = 'withicons-luxe:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsLuxe: string
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:weight */
     case Weight = 'withicons-luxe:weight';
 
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:whale */
+    case Whale = 'withicons-luxe:whale';
+
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:wheat */
     case Wheat = 'withicons-luxe:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:whistle */
+    case Whistle = 'withicons-luxe:whistle';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:wifi */
     case Wifi = 'withicons-luxe:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsLuxe: string
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:workflow */
     case Workflow = 'withicons-luxe:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:worm */
+    case Worm = 'withicons-luxe:worm';
 
     /** @see https://icones.js.org/collection/withicons-luxe?icon=withicons-luxe:worried */
     case Worried = 'withicons-luxe:worried';
